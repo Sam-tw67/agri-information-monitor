@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-12-01",
   "sent_articles": [
     {
       "url": "https://udn.com/news/story/7241/9751354",
@@ -1639,6 +1639,34 @@
       "published_date": "2026-11-27",
       "source": "桃園農改場－活動訊息",
       "sent_on": "2026-11-28"
+    },
+    {
+      "url": "https://www.newsmarket.com.tw/blog/245043",
+      "title": "為何台灣地瓜能20年蓬勃成長？從超商烤地瓜到外銷日本，解密兩大供應商經營心法",
+      "published_date": "2026-11-30",
+      "source": "上下游",
+      "sent_on": "2026-12-01"
+    },
+    {
+      "url": "https://www.tcdares.gov.tw/theme_data.php?id=16434&sub_theme=hot&theme=news",
+      "title": "農業部臺中區農業改良場115年生物資材應用研究室約僱技術員公開徵選公告",
+      "published_date": "2026-11-30",
+      "source": "台中農改場－最新消息",
+      "sent_on": "2026-12-01"
+    },
+    {
+      "url": "https://www.tydares.gov.tw/theme_data.php?id=7199&theme=activity",
+      "title": "移至協助公告~「農業部因應國際情勢農糧產業支持措施作業原則」",
+      "published_date": "2026-11-30",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-01"
+    },
+    {
+      "url": "https://www.tydares.gov.tw/theme_data.php?id=7227&theme=activity",
+      "title": "移至於本場辦理「115 年農業永續經營與企業 ESG 合作實務工作坊」",
+      "published_date": "2026-11-30",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-01"
     }
   ]
 }
