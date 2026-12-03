@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-04",
   "sent_articles": [
     {
       "url": "https://udn.com/news/story/7241/9751354",
@@ -1837,6 +1837,41 @@
       "sent_on": "2026-12-03"
     },
     {
+      "url": "https://www.tydares.gov.tw/theme_data.php?id=7225&theme=activity",
+      "title": "移至協助公告~財團法人農業科技研究院辦理「農業精準定位服務說明會」",
+      "published_date": "2026-12-02",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.tydares.gov.tw/theme_data.php?id=7218&theme=activity",
+      "title": "移至於新北市三峽區辦理115年國產有機質暨微生物等農田地力肥料推廣暨農業政策說明作物栽培管理技術諮詢",
+      "published_date": "2026-12-02",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.hdares.gov.tw/theme_data.php?id=14978&sub_theme=hot&theme=news",
+      "title": "115-12-02 公告--花蓮區農業改良場115年農業技術團(瑞穗團)考試及格名單",
+      "published_date": "2026-12-02",
+      "source": "花蓮農改場－最新消息",
+      "sent_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.hdares.gov.tw/theme_data.php?id=14979&sub_theme=hot&theme=news",
+      "title": "115-12-02 農業部116年度「智慧農業生態系整合推動及國際布局輸出」業界參與計畫自即日起受理申請",
+      "published_date": "2026-12-02",
+      "source": "花蓮農改場－最新消息",
+      "sent_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.hdares.gov.tw/theme_data.php?id=14980&sub_theme=agri&theme=news",
+      "title": "「芝麻開~~燈?!」運用高效補光技術，宜蘭冬季芝麻菜倍速轉大人",
+      "published_date": "2026-12-02",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-04"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3QtWWg5NXJsekN0cTlxVGhNMXZWQU5sWHk1bldERU5DOFcydlFtNk1SdFZ4S0pLUmliX0xNTV81ajFoTlBEMnR3Mm81WkdqQk9NVUV6T2hITjF6cXkxdGhpempaaWJpZVNQcUhheHhSY0lDM0tnTDhWQjdJVzBWZWFLN05DcllWcnc?oc=5",
       "title": "協助公告國立中央大學謹訂於115年11月20日至21日辦理「第八屆衛星科學工作坊暨2026臺灣太空科學聯盟年會」 - 農業部花蓮區農業改良場",
       "published_date": "2026-12-02",
@@ -1856,6 +1891,20 @@
       "published_date": "2026-12-02",
       "source": "農業知識入口網－農改場農情關注站",
       "sent_on": "2026-12-03"
+    },
+    {
+      "url": "https://www.newsmarket.com.tw/blog/245204",
+      "title": "人生跟著稻穗成熟，四季耕讀農園 15 年自然農法之路，從土地找回生活滋味",
+      "published_date": "2026-12-03",
+      "source": "上下游",
+      "sent_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.tydares.gov.tw/theme_data.php?id=7230&theme=activity",
+      "title": "移至協助公告~國家發展委員會116年度補助「地方創生青年培力工作站」申請須知",
+      "published_date": "2026-12-03",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-04"
     }
   ]
 }
