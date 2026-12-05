@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-05",
   "sent_articles": [
     {
       "url": "https://udn.com/news/story/7241/9751354",
@@ -1905,6 +1905,41 @@
       "published_date": "2026-12-03",
       "source": "桃園農改場－活動訊息",
       "sent_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.newsmarket.com.tw/blog/245254",
+      "title": "當高中生接管廚房，連主廚都驚艷！海葡萄釀康普茶、米粉做 TACO，發揮永續創意",
+      "published_date": "2026-12-04",
+      "source": "上下游",
+      "sent_on": "2026-12-05"
+    },
+    {
+      "url": "https://www.newsmarket.com.tw/blog/245234",
+      "title": "紫蘇走進健身房，紅球薑打入寵物市場，山苦瓜已成明星，保健市場成農業新綠金",
+      "published_date": "2026-12-04",
+      "source": "上下游",
+      "sent_on": "2026-12-05"
+    },
+    {
+      "url": "https://www.mdares.gov.tw/theme_data.php?id=6191&theme=hotnews_ws",
+      "title": "預告修正農藥標準規格準則",
+      "published_date": "2026-12-04",
+      "source": "苗栗農改場－最新消息",
+      "sent_on": "2026-12-05"
+    },
+    {
+      "url": "https://pesticide.aphia.gov.tw/information/Data/NewsContent/3456",
+      "title": "公告修正「二、四－地胺鹽」農藥使用方法及其範圍如附件，並自即日生效",
+      "published_date": "2026-12-04",
+      "source": "農藥與法規修正彙整表",
+      "sent_on": "2026-12-05"
+    },
+    {
+      "url": "https://pesticide.aphia.gov.tw/information/Data/NewsContent/3455",
+      "title": "公告修正「液化澱粉芽孢桿菌PMB01」農藥使用方法及其範圍如附件，並自即日生效。",
+      "published_date": "2026-12-04",
+      "source": "農藥與法規修正彙整表",
+      "sent_on": "2026-12-05"
     }
   ]
 }
