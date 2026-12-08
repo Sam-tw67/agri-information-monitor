@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-12-05",
+  "updated_on": "2026-12-08",
   "sent_articles": [
     {
       "url": "https://udn.com/news/story/7241/9751354",
@@ -1940,6 +1940,27 @@
       "published_date": "2026-12-04",
       "source": "農藥與法規修正彙整表",
       "sent_on": "2026-12-05"
+    },
+    {
+      "url": "https://www.newsmarket.com.tw/blog/245267",
+      "title": "台灣烏金產業雙重危機，八成烏魚子來自中國低價魚卵，養殖過度仰賴野生烏魚苗，需啟動改革",
+      "published_date": "2026-12-07",
+      "source": "上下游",
+      "sent_on": "2026-12-08"
+    },
+    {
+      "url": "https://www.newsmarket.com.tw/blog/245311",
+      "title": "搶救營建土方，犧牲台灣農地？內政部擬放寬營建土方進農村，環團憂「非法棄土就地洗白」",
+      "published_date": "2026-12-07",
+      "source": "上下游",
+      "sent_on": "2026-12-08"
+    },
+    {
+      "url": "https://phis.aphia.gov.tw/article-1-102-172532",
+      "title": "11月下旬調查之斜紋夜蛾密度已達黃燈警戒。籲請農民加強防範工作。彰化縣政府、防檢署及田邊好幫手關心您。",
+      "published_date": "2026-12-07",
+      "source": "植物疫情彙整表",
+      "sent_on": "2026-12-08"
     }
   ]
 }
