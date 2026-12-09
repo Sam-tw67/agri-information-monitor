@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-12-08",
+  "updated_on": "2026-12-09",
   "sent_articles": [
     {
       "url": "https://udn.com/news/story/7241/9751354",
@@ -1961,6 +1961,34 @@
       "published_date": "2026-12-07",
       "source": "植物疫情彙整表",
       "sent_on": "2026-12-08"
+    },
+    {
+      "url": "https://www.newsmarket.com.tw/blog/245358",
+      "title": "暖冬飆上30度，農作生理大亂，茼蒿、小番茄減產，蒜頭洋香瓜蜜棗都受害，果樹恐受影響 3 年",
+      "published_date": "2026-12-08",
+      "source": "上下游",
+      "sent_on": "2026-12-09"
+    },
+    {
+      "url": "https://www.tydares.gov.tw/theme_data.php?id=7226&theme=activity",
+      "title": "移至「仙草產業加值研發成果研討會」開放線上報名！",
+      "published_date": "2026-12-08",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-09"
+    },
+    {
+      "url": "https://www.tydares.gov.tw/theme_data.php?id=7229&theme=activity",
+      "title": "移至協助公告~辦理「115年食農教育專業人員在職訓練課程-茶香入境・五感尋味」",
+      "published_date": "2026-12-08",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-09"
+    },
+    {
+      "url": "https://www.hdares.gov.tw/theme_data.php?id=14983&sub_theme=hot&theme=news",
+      "title": "115-12-08 農業部委託社團法人中華民國全國中小企業總會辦理「115-116年度電農培訓及輔導專案-電農初階班」課程",
+      "published_date": "2026-12-08",
+      "source": "花蓮農改場－最新消息",
+      "sent_on": "2026-12-09"
     }
   ]
 }
