@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-10",
   "sent_articles": [
     {
       "url": "https://udn.com/news/story/7241/9751354",
@@ -1347,6 +1347,13 @@
       "sent_on": "2026-11-23"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMmpvQ05LbjhxaVpOajg1YWFJTFVmNXZNQlA3eGwyclVDQ2UzZGszOHdJR29QcjFVUzdvdDZoY04zYlA0Y0V4TFRmWDRCOF9CcjQ1MFJiRm81aTYwVmhXX0VSVGN2MnY2d2c4VEFDdU01VW9ldF9QSjhQenp3YWM0aFYwdmRuNDQ?oc=5",
+      "title": "養殖水產保險低溫型保單延長至115年11月30日止 縣府籲請漁民把握投保 - 農業知識入口網",
+      "published_date": "2026-11-12",
+      "source": "農業知識入口網－農改場農情關注站",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.tydares.gov.tw/theme_data.php?id=7215&theme=activity",
       "title": "移至於新竹縣尖石鄉辦理115年「原鄉特有作物種原保存與育苗技術」講習會",
       "published_date": "2026-11-13",
@@ -1438,6 +1445,55 @@
       "sent_on": "2026-11-19"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQTZwakd4bmRPc2pScHg1SWxVS3BRd1BmMTR0TGVjS21kZmlDNTVZbVZDcEhjNHFmNGF6Y1Zjelo4V2JVT0QwdGRyYXc5b1pIRUxWSnp2Nm9jdlFRR2lzUkJwaUstZFZXNDFZblpNcml2QmM0eDQzU3U4ZEc0elJNTzRIOWZ2YVZaM3c?oc=5",
+      "title": "協助公告國立中興大學謹訂於115年11月19日(星期四)於農業環境科學大樓7樓及食品暨生技實習工廠辦理「有機食農教育種子教師培訓課程」 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-18",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVA1V2twRzJzNnJWdDFDRmRlaGphR1RTX3pjdUptRkI0dVFMYWoxcnp0RTRoV0ROb3lRODNLSzFUX1RxeXdkMnhYVjFtanRIMndvT0diakotTmdIU05mM2d3RjJkN18tOUxuOTBDT0VQZTVzTFBCRWFHTWZpZkRyUFBFaTZMX2tVenc?oc=5",
+      "title": "協助公告農業部臺中區農業改良場辦理115年「國產雜糧科研永續競爭力策略論壇」，敬邀農友踴躍報名參加 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-18",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdmFnMHAtbHU3WEdIOXJYUWNXSkJVU2RueWZPVjUwYTdZTU9ZUGZCb1Qza1R3bmdZdm9tUFpMbGtOX2FQcTVMdXMzMTF3b3BSdUlucHNucFBZUWVrWThiYUpOS1NfWFp5UHhxM2RXNXk2ckx6cXFodHk5NWx5dHlXTkFkb202d1FiaUE?oc=5",
+      "title": "農業部公告宜蘭縣為辦理115年薔琵颱風農業天然災害現金救助及低利貸款地區 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-18",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbEFiekxXZjV6ekJEbU9JU29WRElhMV95ZmVvOXdsNEk0Qmt3RjVOd2tyTUVaMTBISmxTc2pJRVFrWmZ4WklvbHlUaFpGc2NvZld0UnVTenY1R3QxMzVHZjc2WEMzNUpFTmpxVDJNY3dHel9YTERRVEVoYjZzYy1mVFNnRkdnbFc4T1E?oc=5",
+      "title": "農業部公告花蓮縣鳳林鎮、玉里鎮及豐濱鄉為辦理木瓜等農作物115年薔琵颱風農業天然災害現金救助地區 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-18",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnRJTHA4Z3lJOXNuUDBGZmFxdEd5Tlo3QlEzWEVMWWhEQUdkanRLSUx4QUk5MmRkRFo5VXNVTG0xMUxmVm54Q0xYZUJvMmhDeTViV1JyOS1FUDZJQ0JNd1BXaU9nbFEzT29ObThxeFhkdFphOThmcFBjZFpvVTdMeVcwbHN5dFRGNmc?oc=5",
+      "title": "農業部為協助精進初級加工場相關政策，本部於115年10月、11月份辦理北中南東計4場次「農產品初級加工場政策精進座談會」 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-18",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNTJKTFBUYUFaUHhMSjBRb0YyNEx4V2pDeXJSaVRFZ1hGY3R0M3E5VllYN1U5UGtQTWdwMjVkdGpCVFo5Q0FDU21ZV1lWckFBNklHZXhCNGIwOTJQWHR2Rm03VVBsZnNpLTFwSy1yel9Ra1c2ZEhMQXlscHE3YnNDMw?oc=5",
+      "title": "鏈結中草藥產業新價值！花改場「中草藥栽培管理與加值利用班」圓滿結訓 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-18",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWHJYcVdzVFIxQkEyWlJNWWxOZUJmOWxyeWdjbzQ0cnpvUFpaZjIweGdNXzFGb2ZiUmYzOW1WVXVfdnNiNzdfZEJBUXVwR053bEFzcmUzTFRvSndFU1NENHBlS3FHN0pEeThOcjdQNWtlSWNZSWc1cjNSQzFxdk85eA?oc=5",
+      "title": "風雨澆不熄熱情！花蓮農改場開放日熱鬧登場 家政70週年原味慶生 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-18",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.nvri.gov.tw/Module/DisplayNewsContent.aspx?nid=7T30nIelDyU%3D",
       "title": "構築動物防疫合作網 獸醫所與嘉義大學簽署合作備忘錄聚焦技術雙向流動",
       "published_date": "2026-11-18",
@@ -1480,6 +1536,13 @@
       "sent_on": "2026-11-20"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhZEVZWFdTTVFBV0FCRTJyXzdQbVVQZjB5OUNiaDNLWVBtamN2bEZ4OXRiYTZBYTNfWFdoenB1X3lySS02VkFoUXdLbGNPM1ltOF94VU9zRnJZQQ?oc=5",
+      "title": "雲林縣銀葉粉蝨密度有上升趨勢，請農友加強防治。雲林縣政府、防檢署及田邊好幫手關心您。-疫情預警 - 植物疫情通報系統",
+      "published_date": "2026-11-19",
+      "source": "植物疫情彙整表",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.hdares.gov.tw/theme_data.php?id=14974&sub_theme=hot&theme=news",
       "title": "115-11-19 國立臺灣大學農業零碳技術與管理創新研究中心謹訂於115年11月30日（星期一）辦理「認識農業碳排放與農業淨零政策介紹（入門）」課程",
       "published_date": "2026-11-19",
@@ -1487,11 +1550,25 @@
       "sent_on": "2026-11-20"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcU9fSXFUTC13Z2pmamxsbXR3R0NfZ0xueGpGLVJYekxSSXJCdEJNbUYyOHFDRWFmNU1FaGpHckVINzVKY1VNWjJ0ZXRXakkteXVycjJrWjZIX2lBNG5nWW8wV0pwRWZLdXZvR1IzN3dockJMWlBRRjNGTkUtUTJaRWItMEtZbG5YSFFrZTFnTjNCZkl0OXo3OFlR?oc=5",
+      "title": "「連續11年調升最低工資」-行政院文宣 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-19",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.hdares.gov.tw/theme_data.php?id=14975&sub_theme=agri&theme=news",
       "title": "串聯本土保健作物研發與產業加值！產官學專家齊聚，攜手開創機能性作物新契機",
       "published_date": "2026-11-19",
       "source": "花蓮農改場－本場新聞",
       "sent_on": "2026-11-20"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWTF0Nkk4dnVFNUQyR1VHMU0yWDVlZVhHZjR5SnEzMFgwS0FaTkhCQ1Y1U3d3dUVneV8yN3JOYnQ3STNRWW5mY3h4eGhHYWpGQWNPQVRUTzlHM0ZGX0d6cVhfZ2R0VHFhM21IYWs4LXQ1XzYzRXctZFNZNXFFN1JLSS1jeUpkbnNvNFd0c1dhb0l6cVE?oc=5",
+      "title": "化學藥品及耗材一批購置案(花蓮區農業改良場) - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-19",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWDBTbXJoYXMydzJCdURPSXRzcm5TMnpEU0JoZ2JaMl8tRldLQ3l6R2hxTU9lV0p0V1Q3QW56dE9kN2xRcFV2REYybm44SXNLMkZfOE0tcjZqMGFlUl9pMFZ1RmxtU3ZNQnNaLXlKUmxJSGo0YXBITG5Gd2VSbVZyMXZoOG1vdEVtYTFN?oc=5",
@@ -1506,6 +1583,13 @@
       "published_date": "2026-11-19",
       "source": "花蓮農改場－本場新聞",
       "sent_on": "2026-12-03"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWh5YTc0VF9ZVkx2WTlGVWlOREZ1QkdDbTNvOHJlRmNmalF1clNpWXNjUnhWMU5kVldCaFhsTkZVSVVSZGRhaDlkNGs2QTh6NFhzVXVsWXhUUGs2MVBjNXRnTzFYbUZmY0xLNmFEeU5mQncwVGJUSVAxRGl0cnRuVjNoTUlvX3J3dkE?oc=5",
+      "title": "農業部辦理「115年度農業移工雇主訓練課程」，請農業移工雇主及申請外展農務服務之農場主(要派單位)踴躍報名參加 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-19",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
     },
     {
       "url": "https://www.mdares.gov.tw/theme_data.php?id=6190&theme=hotnews_ws",
@@ -1536,6 +1620,13 @@
       "sent_on": "2026-11-23"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQby1NRWRJakwzTXA5RHRtWHRaT1R3SjFOeW01dkNIZ0V5Vk9jQVQ5bS0yMG1jQWNMN1I3dzFOaWxwSVhTaEowemp5cHVseTh4QVp0LWEzbEtYdGJlc09PMmpPVnRqbTFiR0ZPdHpsdmRicUZIMkVwYllhWFZKMFNVbVl0aHJ5MEE?oc=5",
+      "title": "農試所建構花粉耐溫性快篩技術 助攻作物耐溫度逆境育種與國際市場布局 - 農業知識入口網",
+      "published_date": "2026-11-19",
+      "source": "農業知識入口網－農改場農情關注站",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.newsmarket.com.tw/blog/244715",
       "title": "牛糞不再是污染源！台南 21 戶酪農聯手，讓牛糞發電、肥水種草，酪農賺錢更有尊嚴",
       "published_date": "2026-11-20",
@@ -1550,11 +1641,32 @@
       "sent_on": "2026-11-21"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGtkWlZobFNSZUxLZUtjZ1BaTVVDMGR6NWFGZi1pTmU0VXRSY1lBdUJmdEJ0engxY0g0TzZiT3A1emtteXRwRFJqX1NvRkFPaDBlZWpTellkWGpGUklvMVFJYm1LRF9DZmRSMU5wR1V6aU1VSG9jdjNzZUJyX3NGVkZQSnJCam9HTFZqei1scnhLRlF6bWZJ?oc=5",
+      "title": "115年報廢財物場內公開拍賣案。 - 臺中區農業改良場",
+      "published_date": "2026-11-20",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3Nk03ZTJXSzl5bEtObkNFaHM5ZklnMEZlck0zOWFyLWxQWi1DbHp5X1o1ak1KVzBpaERablZ4STVkeXVoSnFTa2JSUkJpUS1KUWdHOXZhUUk0S1FUMktmTW9EVmZiVU0?oc=5",
+      "title": "會計月報 - 農業部桃園區農業改良場",
+      "published_date": "2026-11-20",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.tydares.gov.tw/theme_data.php?id=7223&theme=activity",
       "title": "移至於新竹縣尖石鄉辦理「115年國產有機質暨微生物等農田地力肥料推廣及因應氣候變遷- 高冷地蔬菜栽培調適與農業政策說明作物栽培管理技術諮詢會議」",
       "published_date": "2026-11-20",
       "source": "桃園農改場－活動訊息",
       "sent_on": "2026-11-21"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV3o5elZxNGplQ1dQalhYQXNXZVRGWnBPQkRXbEpMVmpjVVRHV1pXdzJXZVVvaDZVMWN3WmMxNkY3aV9VZjFvUHVpNXAzY1lWQ0xzX2EteU5jTGZsSmxfVE93MHg5Q1ZRTUtOc1JLMkZhdk9sckJYd0x2M2FPR3pxN3N3?oc=5",
+      "title": "辦理「115年國產有機質暨微生物等農田地力肥料推廣及因應氣候變遷- 高冷地蔬菜栽培調適與農業政策說明作物栽培管理技術諮詢會議」 - 農業部桃園區農業改良場",
+      "published_date": "2026-11-20",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNjdPTXViM2x5Rkx3SGdHZUpVOGp3aktOTnRvREtJczA1VzlTcVV5b1NjRml4a1E4Mmx5NkloQVc0VXRhZXhVOWRSLTJTVzFJYTU2N2g4TnlSdy1GWXdxUWtjVnJaSWVNcHNWZkd2RkVyQlhfMXpDbTJKOTRNeVhRUUxB?oc=5",
@@ -1585,11 +1697,46 @@
       "sent_on": "2026-11-23"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcnFQNTJLRVM2b19tdUxoUy1rZWhGc001WmdLaWNFTDRFX3lfREhrZ2VrRVFGT2JHWUNqRVZaUFpISG5YWGtZLUJibXJISDFtSFdLelhhQV82NUMtdW5jSVNsMTdMcUZTRTl2dlExZXp1YmNqV1RlajhpZUJOWWR2RkJwblR2Z09TVFFV?oc=5",
+      "title": "強烈颱風「薔琵」即將來襲，臺中農改場籲請農友提前做好防颱準備工作 - 臺中區農業改良場",
+      "published_date": "2026-11-21",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdUpLc3I3a2tJd0wtRXBoU0hjQW5iaGI5emhvTDhhV1VHMzNodld6ZFFRVk40Rk1aTUdmaERZVUVzdUZULVM4SEV0QldiNlJnVUU3X1YyaDQzSHNmTjhLS3E1LWNOT1ktd0xhQS1rVFY0WlIydGgtM080TFFUTFhoTmJXMnU3bkExU1pv?oc=5",
+      "title": "臺中區農業改良場 114年度年報出刊了！ - 臺中區農業改良場",
+      "published_date": "2026-11-21",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5dlF6NWIzeHVLeGNXOGZUWkV5R19VelFRaHRMYVhJbHJwZHhrdGZTSmdabGZrU2FPRENFYmtscExZOUlHbC1MNkM3alAtUVBYMEVjU3dkclRTZldOUzJz?oc=5",
+      "title": "115.01.09 【日本米比賽解密】如何拿下金賞？評比過程與食味值/味度標準全解析！ - 農業部桃園區農業改良場",
+      "published_date": "2026-11-21",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZcHZVM3FzQk9KMWNyOWZzNnhSb1hhQ2dNQ19DS2NnUkVVR2c3dGZSdjMwNWZUYlJNQ1lOU1BIaVdVNzZ4Q1VEV1FNQWJUWTRWZUNBdnNuazNGSzJlU3NhMXJrNGU2RlhuY3AzelpJQzg1NmpFVWlaeHhKNms?oc=5",
+      "title": "於桃園市龜山區辦理「115年國產有機質暨微生物等農田地力肥料推廣暨農業政策說明作物栽培管理技術諮詢」 - 農業部桃園區農業改良場",
+      "published_date": "2026-11-21",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWNlRCZUNsYnc4SHFVQzB6X0VaOThubFlkVjA2ZUZQemlkUjNmc0dkbnQyVTNqQ3JnRHg4ckU0dm50UjF3cy1pZW16WDRlS2QyWFlfZElNTkpnSW1WRlE?oc=5",
       "title": "割草機救星①｜割草機發不動怎麼辦？(花蓮區農業改良場) - 農業部花蓮區農業改良場",
       "published_date": "2026-11-21",
       "source": "花蓮農改場－本場新聞",
       "sent_on": "2026-12-03"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1leFdrTkJJQm5UQlZoNHFnY0dlcFMwbmtab29DZmMyc195Sjd1NzBsYkVSODVYd0ZZeDg5azBubUhlbEZkNzN5TXVYNlg3WUtUTDY3ZU8zT0haT0w0aWc?oc=5",
+      "title": "割草機救星③｜割草機保養與長期存放(花蓮區農業改良場) - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-21",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1reExBd3BUNmpNdklMR01ac3ExOXNyQ0VRWVZZZl9UMjVSQ3BOOVY3eUdVbnJpSG52TVd6UXJ0akdTdml6Mm9FNjFQRENjN2VTWDlZWkxFb0VIcnVFRFE?oc=5",
@@ -1627,11 +1774,32 @@
       "sent_on": "2026-11-24"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Gdnc1ZGhVcGx4SWJjM3pnTzVaTHZ3WlBxbTJabVRXeVVJZUR6RElrcjRRNlNpRlBacHFaYUpfZF9KZENlemFsTE8zdWw3WW9mMV9VV1pxWm1mSzhSLWo1Nms4N2VHUjVHN1hj?oc=5",
+      "title": "農業技術交易網 - 農業技術交易網",
+      "published_date": "2026-11-23",
+      "source": "農業技術交易網農業新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wOUdRUjBuV1hqNjVfSzVPcGZ3VTVKaDRBWk9TQUhwQlVmZEJKZllhbDdBdlkwYklfVnJjcXFjNWNGSjl4bUVuOXNFMjNmSnViZU5YbDFqSzNsZlMwTm1tUFlfcjZDaDJhUEs4?oc=5",
+      "title": "農業精準定位（RTK）服務說明會 - 農業技術交易網",
+      "published_date": "2026-11-23",
+      "source": "農業技術交易網農業新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.newsmarket.com.tw/blog/244891",
       "title": "漁船上的廢棄釣繩，竟是 AI 產業的寶！以前兩秒踢下海，現在每公斤 25 元收購",
       "published_date": "2026-11-24",
       "source": "上下游",
       "sent_on": "2026-11-25"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdk9HUFBaM3lwLXlNc1d0cjFYWERiTGxheDdtVGhVWlFRYktLbi1KR29WQWZOc2NxYnhta1ViQk9xbEx5ZGVwRjlrd1lOSGRPYm5WT2hfRTkxNGJzd1NKSUFseDVldHpsN3d1Zm5CRTUwTnNRdk1vZTBDeTdrRGRPbXJHYmx4YlNkT3c?oc=5",
+      "title": "港口部落找回釀酒原力 傳承酒麴技藝再現文化香氣 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-24",
+      "source": "花蓮農改場－最新消息",
+      "sent_on": "2026-12-10"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcnFxd2o1MDcxRU1raUVPTnFOb0VFX0VDZmdEWjhob0p5WHJ3Y092cG1QU0lMVXdfMEhKczZJUGhpTWh4eXppMVExMlg3R0NoT1NnQU5FdjhVSEpIVWdmekk5amZ1WVEyZ1ZjT2hJTDZYSkY3ZGZ6dUVuNVRndVJqRmY3Si1Ddw?oc=5",
@@ -1662,6 +1830,13 @@
       "sent_on": "2026-11-26"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNk5La0lGOTV4NnU3cVFhSVlJSXpSQ3lfalk4OHZ6VDREMndVRUpjaVgzNVpZVUdtMTAtMUJYU1N3OElhd25LN215a0VoRXZ5VmQ0eGlFQXlUQV9lU2E5RFpEZm1kNG1GcHY2NVRLNFdTZFRTS1RnRHBDR2RRY0tYTw?oc=5",
+      "title": "跨域整合智慧農機研發成果， 推動農業省工及淨零永續發展 農業智動化研發應用研討會圓滿落幕 - 臺中區農業改良場",
+      "published_date": "2026-11-25",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.tcdares.gov.tw/theme_data.php?id=16427&sub_theme=news&theme=news",
       "title": "跨域整合智慧農機研發成果，推動農業省工及淨零永續發展 農業智動化研發應用研討會圓滿落幕",
       "published_date": "2026-11-25",
@@ -1690,6 +1865,13 @@
       "sent_on": "2026-12-03"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkpjZnZhSTBqaWdjMWkzeXFxWHpyLXVwaDc5VTJua1Fjb3BnU3VhTkNmTWtmV1RhY3hUV3JaTTlZdFhiZDNzSHlxbkFqUTlNd1NKdHVEMXJqMi1oaHlDSHFZTFhUUG5iRk1sWVRRRWozVEF2SnV0LS0taExPWnlsTg?oc=5",
+      "title": "串聯本土保健作物研發與產業加值！產官學專家齊聚，攜手開創機能性作物新契機 - 農業部花蓮區農業改良場",
+      "published_date": "2026-11-26",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.kdais.gov.tw/theme_data.php?id=10379&sub_theme=announcement&theme=news",
       "title": "移至近日降雨病害發生風險提高，籲請農友加強田間巡查及防治",
       "published_date": "2026-11-26",
@@ -1709,6 +1891,34 @@
       "published_date": "2026-11-27",
       "source": "上下游",
       "sent_on": "2026-11-28"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3NXVU12bWt2b2U5MjlCS3c2MXg2UFNxeWxndG80Z1V0ZmdsMkFMUm8wMTI1cDlqT3B1ZVhxU1VJZG5YN21UWEZ2UlVLSXFvU1ZjWERJLTkwUDFrZmpZMWxxcElrX3hjSWJBQmNQY20xZ25UYXBwdUVNWmY0Z1ZIUWVfTFYzNUU0Q0Nfdw?oc=5",
+      "title": "中部地區水稻飛蝨類及瘤野螟害蟲發生，臺中農改場籲請稻農加強管理以降低危害 - 臺中區農業改良場",
+      "published_date": "2026-11-27",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFQwZHQtUmhWS0x1dUhTbjNENzBPc0dEYXVwRXdFUmU2bVlJcnVobzYybTNpMmxocEN0RFNodTROYXRxWTlrWTlyYzlQNmFENEhFRW1aUTNRaXFMWHZjTEtCTkVHUnlpOThLUXpWN01jZzNRRXl4OXI1MTV5dXFNZnBB?oc=5",
+      "title": "國產雜糧科研永續競爭力策略論壇登場聚焦落花生、小麥、蕎麥及紅豆 - 臺中區農業改良場",
+      "published_date": "2026-11-27",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0U5UThrNldhdFpLNGxyOFpQaDNXNlAweWFlbXFucVphTUVnaWZDVTR3cWFUUy02ZldNdDRRczhfb2wzMFMyTlF0S0NKMUpESk5QQUhhbEMyWUxMMHZHYl85TTVDMUlYa0hNUG1KejI3TGQxdUN6ZjcwcENvSTAwSVVn?oc=5",
+      "title": "園藝療育健康與應用研討會圓滿落幕各界齊聚臺中農改場共促園藝療育科研與產業發展 - 臺中區農業改良場",
+      "published_date": "2026-11-27",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbExfc2U0YU1QenFoYnd5Wkxlc09zN04xS1QyLTNKanE1N3JOcWZzN0pIblhOV254TllVQkJBWVBQLS1VekRvbkVUemNYM1ZnR2JyU2I2TVdZbnhrbWtpdmh6UDZKT2d6RXphX01FYlk5d1hjMHR4Tkh5bFJ2Sm5neTdn?oc=5",
+      "title": "耐熱、早熟又耐儲藏！橘肉洋香瓜新品種「台中3號」 香甜登場 - 臺中區農業改良場",
+      "published_date": "2026-11-27",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
     },
     {
       "url": "https://www.tydares.gov.tw/theme_data.php?id=7210&theme=activity",
@@ -1753,6 +1963,34 @@
       "sent_on": "2026-12-01"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XcmtHY1ZQVm9sOTlESlZONGk2UDF0R2FNMm9OLUFsUndZemY2eEpOZjFfSENFWW92TFVwVG85TUVEa2FQanZxM2cyYjBtRmwtOGF6dXJkVFg5bi1JS2VJ?oc=5",
+      "title": "你一定要試試～不苦不澀的完美搭配 - 農業部桃園區農業改良場",
+      "published_date": "2026-11-30",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBic2RybG9BQkFiUWxLVGJ3SXFPTG9hS1AyYmdOX29FYjY3eXNQVENXSVZLR3VrWm94OURTSGt5MWp6bktmY0IzSWdIV2Z3X0dTOVJsOWRQNDZJRmFILWRn?oc=5",
+      "title": "你吃的到底是哪一種「四季豆」 - 農業部桃園區農業改良場",
+      "published_date": "2026-11-30",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xNF9Nc3B3QWZTU1Z0X0hwbHMtYVRQSkhtWmdfMkdDYnVIVEpVenhVYVZrWm1aMl9iaVV6Q0ZxVHk1cVBHUjc3MmhxVHRmelAzTE9WVnFvNXl1cWFzUmw4?oc=5",
+      "title": "你知道「花椰菜」為什要「蒙面」嗎? - 農業部桃園區農業改良場",
+      "published_date": "2026-11-30",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUTDl4RDFiWXVMS2FJajB1QURqX2g1UzJLNzJIbUZnY3l6SWFVNlpqVlpWaE1zMmwzSkJWbUUtNnNVZThEMHF1NXM5WTNfUUZlc3VKTnhNQTd4eHZkRGxj?oc=5",
+      "title": "台灣常見蓮霧大集合！ - 農業部桃園區農業改良場",
+      "published_date": "2026-11-30",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1paHBRcWFKY0JNSGRsSjRmT0o4Q08wWEN2cWEtc2F0c2s2NUxCWGlKaWx6bExhbVhCRjNnZXNBb0tDRTNTNmRIYnREYlc0ZnMwekdndVlmMTlVZUdDUHItd0Q2VzRUeWRBemlLZ3d0VUM3SVZPV2xRVkJlR2M?oc=5",
       "title": "於金門縣金寧鄉辦理「農牧業剩餘資源無臭堆肥技術示範」 - 農業部桃園區農業改良場",
       "published_date": "2026-11-30",
@@ -1781,6 +2019,13 @@
       "sent_on": "2026-12-03"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyTVVyZllwN3JHQWw0cnVYdy1mRGlWVTBTYWFoUG94MVM2S0xBNTdIc2ZjQkREMXVsY0JkTjlmSTFMdVlXSGo5QnVUWVJKdEl5N1dicHdIZzNTUEdaX3lj?oc=5",
+      "title": "黃澄澄的柳丁，是冬季最暖心的顏色！ - 農業部桃園區農業改良場",
+      "published_date": "2026-11-30",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.newsmarket.com.tw/blog/245080",
       "title": "台灣芝麻育種大突破！南改場十年育「台南 2 號」，不易掉粒、可機械採收，鈣質更高",
       "published_date": "2026-12-01",
@@ -1788,11 +2033,32 @@
       "sent_on": "2026-12-03"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5veXgtVHpPb1h3S19mSmo5a01ZRDJmdjFrU2pZNUR2TlE2ZnBoa0JGUVJYb1lvLWIzU0FkcVNURGd6YUVqOWpyNDREUndoOFMzamJoakx6UmRuR1BJc0pwaTdNYk1jZFo4RldDZmdqZmR3dFJqOHMwbE5MSmc?oc=5",
+      "title": "最新訊息 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-01",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85N0llTEtzMW1YSGFTTmJTRWZwdUx0WUNxWWt2Nnd3eVdDV00yb0ZXU3p2dEc1TzJUV3BMYktIWmY5RFkwZlVSUEhBMDFvVkR4dWNCZGxjVDVYRmZkZU1yMmRVNS1pMF8xQkVQYjRoVUVGSjBEcFo1SF84SFcxVWs?oc=5",
+      "title": "農情電子報 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-01",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://phis.aphia.gov.tw/article-1-102-172528",
       "title": "番茄開花結果正當時，籲請農友防治粉蝨預防病毒病。臺南區農業改良場、防檢署及田邊好幫手關心您。",
       "published_date": "2026-12-01",
       "source": "植物疫情彙整表",
       "sent_on": "2026-12-03"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtVTY2bVNxZEswVnUxdnUwc2hfN0x1ZXBqOWhwOFNYX3pRMEJUSnlhRUhaaW1nTmdTU0JDSHRnalVYXzZWSzJZZ1RLWkJEY3FHWGlyY0h0MWN2dw?oc=5",
+      "title": "番茄開花結果正當時，籲請農友防治粉蝨預防病毒病。臺南區農業改良場、防檢署及田邊好幫手關心您。-疫情預警 - 植物疫情通報系統",
+      "published_date": "2026-12-01",
+      "source": "植物疫情彙整表",
+      "sent_on": "2026-12-10"
     },
     {
       "url": "https://phis.aphia.gov.tw/article-1-102-172526",
@@ -1821,6 +2087,20 @@
       "published_date": "2026-12-01",
       "source": "花蓮農改場－本場新聞",
       "sent_on": "2026-12-03"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fZjA4WU9yMnNjd1RZUlkwdUdfdTlUMWlkbGNUdjlFeHZ5bWpQcWhUbWw1TzB6bXZXZGxkMHY2NnYxcm5PWDk2WVFIMExDamlHaGduejJJTTBqbFBnNm4zcEVjbExycjhVN3RpNGR5cEZoanM?oc=5",
+      "title": "116年度第1次文化部語言友善環境及創作應用與推廣補助作業要點 - 苗栗區農業改良場",
+      "published_date": "2026-12-01",
+      "source": "苗栗農改場－農業新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rX1lfY1FCNzVGeUw0RWJRUzJyM3J2TVNPbDVGR3hvVDRtYVVwSXhDSnJtQnRfX2RIS2VOTWFORG9ucVludm9aeXl1ZXBUNWFyc2c2T2Y5eTUtcEZENnZKRlQ5UVpDNVhTSVNrNVNIM0lrVDA?oc=5",
+      "title": "連續11年調升最低工資 - 苗栗區農業改良場",
+      "published_date": "2026-12-01",
+      "source": "苗栗農改場－農業新聞",
+      "sent_on": "2026-12-10"
     },
     {
       "url": "https://www.newsmarket.com.tw/blog/245153",
@@ -1879,6 +2159,13 @@
       "sent_on": "2026-12-03"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaZmtuLTJHZTJwODBIcU1mV25senh5M2xVTkZ6MjdJVm1ETnZnUDVvM1RROGoyUXh0c0pTeG5qU1RkZUFVb1B1bFBTNG14TVJ2TEhwUm96S0NSaHJfTjdYVkJQbjFJSm5IaC1J?oc=5",
+      "title": "農業技術交易網 - 農業技術交易網",
+      "published_date": "2026-12-02",
+      "source": "農業技術交易網農業新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMjhQQkFDaWZBWVRUU1BZV1pYbFBvTnBiTWktZWppZjFEb2VpclZQb2RocGlEcEJpZUd5VzBxb0x2cV9VMWNhU1BheXBCcUhELURwYnNzT0dKVEZPT0c1ZkR6NlNWMGF6alBWSjZZYkdpQmpjd3E0Z3BKS0RhN0FSNGs4QjdfdWM?oc=5",
       "title": "農會百大精品喜迎20週年！80家農會、113項精選農特產品榮耀登場 - 農業知識入口網",
       "published_date": "2026-12-02",
@@ -1921,11 +2208,39 @@
       "sent_on": "2026-12-05"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMHI5cWhvOEk4QVNYOFU5Y0R2bVItMG1jaWdNUmJ3WmdzYjhlQ2hMcDM4OVhDSFVjQzMxRVluLUlnVUh6WTMxQXRIMXhIeGlFN3loNVFlbnJTcG55TTRIN0JBZlc1X0xlTVNpak54ak9kWG1SRDVScE9DRWZCelhmZm13?oc=5",
+      "title": "「仙草產業加值研發成果研討會」開放線上報名！ - 農業部桃園區農業改良場",
+      "published_date": "2026-12-04",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nYk02OS1ybmlfZDdmN1VZcUZldGJScXpVVzd4TmZyc2d4emFxdXluQlJ0TFJfaTdUU2ozc09GZG8wajlNT3gxaDFKaWdtOWZsclpfTFdUb3hNSnh1Zi1j?oc=5",
+      "title": "公告本場秘書室科員(A150050)公開甄選結果 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-04",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wNDR6WmZQQ0MyZ2tLZlZrZnUtMGc5NHhsX1IwY0FqV0xXZWV0d3Zib21vQzBONHgteE9ReGo3bnBmWVN4M3dNaFdZanpwX0lZVkx4R3ZCMGdWbUFaLXI1aDRDWVlfcndINTlNRjNNdmEtQlRYalhDODRmcHRVQQ?oc=5",
+      "title": "政策宣導~政府推動「強化社會安全網計畫2.0（115–119年）」 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-04",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.mdares.gov.tw/theme_data.php?id=6191&theme=hotnews_ws",
       "title": "預告修正農藥標準規格準則",
       "published_date": "2026-12-04",
       "source": "苗栗農改場－最新消息",
       "sent_on": "2026-12-05"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjNmX0Fkc2VURExUb2pEa1dXdnR4Ym91MDNXVlVqM3pJcTlsNVdaZ2RZbHhrYWQ1M2xsb2hnZTZhai1IYUloeHY3aE9hYXB1bzNkb3RJTUE2WlF0VHFNWGZKVG5aRDh0TnFDcnh2Y3I4RlRyZVhvTDJIVGduNU9wNVpsaklVSkNQbXRfWURscU04UQ?oc=5",
+      "title": "TATM快訊 - 農業技術交易網",
+      "published_date": "2026-12-04",
+      "source": "農業技術交易網農業新聞",
+      "sent_on": "2026-12-10"
     },
     {
       "url": "https://pesticide.aphia.gov.tw/information/Data/NewsContent/3456",
@@ -1942,6 +2257,41 @@
       "sent_on": "2026-12-05"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14LURvVDFnNW9PM0xmb3NVdThHMEpUWHF0S193dW9SNHV6N0h0azBSbThqMnJMWmhzc3RZTFRZY3JkdW9DYnJLVXBIV1Z2QnNxS20tbUJIVDdEODdfQk1V?oc=5",
+      "title": "蘇鈺琪個人簡歷 - 臺中區農業改良場",
+      "published_date": "2026-12-05",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sWFVHQnpUMElkNjM2V3NvVUNYazk1VF95UVdzZC1EZEw5S3dRU0s2WVJYdWUyMU1MVU1yN1pORG9ZblJHeEx6WGZqOGxTWWs5SWFwYVBMV0UyOWVZUS13UmlfTXEwa2k2REdSMllWVG9TQzJrOG1DVVRPajY?oc=5",
+      "title": "於桃園市八德區舉辦設施短期葉菜類夏季栽培整合性管理技術觀摩會 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-05",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZDV5d0w1b1pwWXlsNEhuVGw3c0dGYURDMERPNVp1NVNmdDB4STBONV9lYWNpRlhVdjM2RFZRWFVmM3lQQWdrTWRRVkR3UDhlbWJPUkJTY1NMWXhzWm5aYXprN18zOGRVRDBLOUp4VjZZTU4ycEdoMWFvR3VWbG9ZY2FfUGRQS0p1TjR3?oc=5",
+      "title": "最新訊息 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-05",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YWXkzZEdNYjJ4clFDc2F2LXQ0OFdGUkIzV1ZCNFBQcDdhajVXR1BYZXd0Q2FWTzVDMS1TYWRCV3hmbmgzZ2lwUzY4anNMSmJOMWUyaUV1NUY2emxkTGJV?oc=5",
+      "title": "記者會-農業部-水產試驗所全球資訊網 - 農業技術交易網",
+      "published_date": "2026-12-05",
+      "source": "農業技術交易網農業新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://www.newsmarket.com.tw/blog/245338",
+      "title": "EP 139：你吃的鰻魚飯哪裡來？台灣鰻魚之神，解開鰻魚三大謎團",
+      "published_date": "2026-12-07",
+      "source": "上下游",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://www.newsmarket.com.tw/blog/245267",
       "title": "台灣烏金產業雙重危機，八成烏魚子來自中國低價魚卵，養殖過度仰賴野生烏魚苗，需啟動改革",
       "published_date": "2026-12-07",
@@ -1956,11 +2306,32 @@
       "sent_on": "2026-12-08"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEhCWTRpZDcwYXp2WUxzUWE1TVROTUJWc2hGS3I1Z0U1eWJnM3Q2Q1ZSVWdlalRJY3MtZnZyb3ZvT0tCYWllNUZXTHhuVjZFbEI3dmRyS2VHQ09QeDRkVk5WQUFoeGxZQ0RrSEVGTWNVZi05RzdvUDkwZk9aQW11aExkeGotQzNqVHRMeDFR?oc=5",
+      "title": "臺中市神岡區「農業技術講習暨農業政策說明會」 - 臺中區農業改良場",
+      "published_date": "2026-12-07",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
+    },
+    {
       "url": "https://phis.aphia.gov.tw/article-1-102-172532",
       "title": "11月下旬調查之斜紋夜蛾密度已達黃燈警戒。籲請農民加強防範工作。彰化縣政府、防檢署及田邊好幫手關心您。",
       "published_date": "2026-12-07",
       "source": "植物疫情彙整表",
       "sent_on": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVk9HNno1VDN3aFlNc1RNWEYzaU1WTDhmY2RDejRTbWRpX3h6Wk1ld20zc0l2cEdKanprRzR3NWU3bTN5SUJyRzhEY2x0VWlHTTdXbWhQMFF2MnR2YWtiSkpiTWVGVWdNeVhWQ2JsdkRfeHFBTFdYeVNsN1FiclVvOEdMb2RHVHg1RTJ5X0VGUHhPQQ?oc=5",
+      "title": "TATM快訊 - 農業技術交易網",
+      "published_date": "2026-12-07",
+      "source": "農業技術交易網農業新聞",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVVEtX2xLSk11Nzc5ZWlZRXFEWTU4bzVPb3NVR0xIbnlmQmt1RGd0MVpId25kTk1uNkZ6U2VoTXJnQ1Y2SW5LSU1wVTBmTGdPZDdJRzZiQjUzS1ZWOVZfX3ptWEhnSE1sb05BR25vMDhRNlFfcDhOTG5kZTZrbE5EVFUxWTJhSjQ?oc=5",
+      "title": "寵物美容競技比賽圓滿落幕 青年學子同場競技展現精湛寵物美容技術 - 農業知識入口網",
+      "published_date": "2026-12-07",
+      "source": "農業知識入口網－農改場農情關注站",
+      "sent_on": "2026-12-10"
     },
     {
       "url": "https://www.newsmarket.com.tw/blog/245358",
@@ -1989,6 +2360,146 @@
       "published_date": "2026-12-08",
       "source": "花蓮農改場－最新消息",
       "sent_on": "2026-12-09"
+    },
+    {
+      "url": "https://www.newsmarket.com.tw/blog/245337",
+      "title": "滿架「台灣芝麻」幾乎都是進口貨！從桂格、芝初到百年油廠，國產芝麻不到 4%",
+      "published_date": "2026-12-09",
+      "source": "上下游",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLTJid1FpSDhQOWhHdjVDdzZIZElPWHZ1QzZjaWhpU0JJOTdfMzBkY2tMRjVtczZFNENhYnM1YkZoOWJ4MzZkYVZqNE0yc2EweXhGU0lrNjUzOENjSFd0ZEdLNVlRcV9CYjlFdnA5ckxrU2d3ZFptamJPUHdFQVpsLTNUNA?oc=5",
+      "title": "果樹(臺中區農業改良場) - 臺中區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMU41OTZtem1hYXp1R1ExdTlWMmRkWmJ4U0d5TkluOF9Gb2U3cXY3aU9na1FTRlVRd3NwN3EzRnBLQU1LWHBpaTQ3ZUJaekVMNkkzVnFMUmFaeWR2NG5hYXdqand0bmhqRHVoaXhVRHRXVmxoQlRhbDNqZVhjM1dfSF9UZUZ3QVNzSEFyMXZxQ3BGY1BaZGZrLXN3?oc=5",
+      "title": "「辦理政策性農業專案貸款辦法」第23條附表1 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUTR5ZGVpYnFNZk1yS3RDOTllUnJMVXFZSzFiLUNXUWc1NmNhSFlhVWxLV3dPUkRVZXNUMlZwTDJuUDV2anJEVFRhYm1qZkZ2cEp6VTZrUHllVjZWWmpVVGFNaW9rWm9rLVk5dHpSVDRoQm4tUWxoLWpqeExyQlUtOThGWG40enUtOS1leUJxczRidWk3TG1vVFR3?oc=5",
+      "title": "修正「國有邊際養殖用地放領先期作業聯繫要點」 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMzFMZWdidWE4MzRsVlpnb0hGcWFYRmhrZFJBQWhmTllxQzVncEYtNHNXaDR1ZkJha3Z0djBEUHBxQU11el9WMDBHcGdOZnBWaWtUdkpOWUw3VHJiZ2R0M0N4YlB1Zm13Ri1LbENZUlBzX1FTbHVJMzVscUVVWkYzYWplbm1UMUc5ZlVxRkp5bGF1SEhseU5DR3pB?oc=5",
+      "title": "政策宣導 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlhQV2p4UzFkVmpQaTlRTU9qbTE5MWh1S01XeU9KNm9aV2ZKQ2FQYnV5VEFidWpnMFFLR3lOLVJTaWJqYjdXenRlbmlHbTNUQUUxWDdVZzk5c01HMHA3TjVlNXUwNnJlRkxDVW1EN0k4dV9MZ0s4RnE5c0c5TnZEcHBQYmlKM3pZQURiS1k3YWRNT3V1ZEZIanN3?oc=5",
+      "title": "政策宣導~《國民體育法》修正草案 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1ZTX2U5czJjekJzcEt2aXpnXzNfa0FWb0FNXzVrSlZXSnQ2Um5OdThkRmwyODg2UmZ0djE4bDlLTEpWcGRmSkFEUlI1NzVSenA3TnNLTVNSWkdZanFBTUJFZXdjV1RreTNHOFI4NkJQVnR3N08wd09hbU5VTnlldWdmVzNGY1JHTVMxWmdxMkRMM25LZng4b3Bn?oc=5",
+      "title": "政策宣導~失智綱領暨行動方案3.0 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmtBNUp4RHp6YkpBVExUYXUtN2J2NnJfZTU4bTZ6SWdzam9TZU4yaFk2VTRGckxCSHBRb1l0NEtUNGE5bU5tMEZQRElSX09Gbm1GWUlKbEFva3ZWemx2ZWxLcDRqaFNxSVM0N1U0R0U4cTBacExicFdrVkxJWElxMWwzeE5hT0hkbzFMbmdqajJwYjI5aEJDRXhB?oc=5",
+      "title": "政策宣導~強化商圈品牌行銷推廣計畫 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRFE0dFdQZFNrSEhxZ09HLUREVjMyeW9Ib0Y1aXY4ajJSVVdhdnFudEFJZDV1b0R4elJoNUFrU0VoeU53VXhiWmloNW9zNnRoYXNPamN6blZHa3o0MzlvNHFyWV9aTXJxQ0Z6TW1JaFVwY05aZjNUR1VYT0RlVzB1RTNwNGJwTE5KaTZqTDVSUEhra3RxMmZMRHdn?oc=5",
+      "title": "政策宣導~打造國家文化內容力 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEtZZ0hmdkFRbjNiZXdyelFsWTlxSF9DTjFOek5YbmtDakVQWndsUUptZGZ3a2lra3J3aE45cEktRk1Id1ctb1YyZFl5Wk5wLW1tZlZibl9yNVp2TXZZbXl4LThiQm9aRWN4cklwUjlxTkxKakQ5RHR1Q0JCczBXZVA4TmlNTlZUbHpjMXFtdlJ4Sy1fRlNDYmxB?oc=5",
+      "title": "政策宣導~支持及壯大中小微企業方案 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnBqSDdHMmlkazRLbTVSTVRBd3R5SXZXakNqNWZXTkNZa1FrenhtNXdPcV9YX3ViSzFGZTAtTlhLaWgxNUR6YmJsbkxqbEY2aWJVTnlCN1pQNnU5cDh1Z3pvWTNMT1pPRjl2NU42RjhSQXJ3dk44VTRWWXJMal9PMGUyVjN5S0lkMzIxY2pJWVVmcXFNcnYyTEFn?oc=5",
+      "title": "政策宣導~最低工資連11漲 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOUtPWC1RTDU1OTVDQlRDSC15OTBEU0lxSE50d3dreTctWU5vUTlEY3dReHU1a01wRVh5cVRXQTdURVdDc2tQTDROdFZJZURLZ1BKNjNoQjlPZDBxSUlIZ2FTdDNxY0lUZEx1SkJZQkZPMTJ2M3VPRnBVbE1uaVdsN0k3VHliYzNGYmdpMUpNc1lFMjRDUW56MWZ3?oc=5",
+      "title": "政策宣導~校園安全韌性2000計畫 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnJ1a2U1N3hlanRCNjZHcWFKbWdQUWo4NS02UFl6U3IzNHlXTlRid19qQmV3bXFacGZGNmEzcmFtLVBxYk8zd1hXV2QzSFd2cjQyRHUwN2tXUTRKWjB4Vkh2MmgxODAyR2tTSTR1NkxMalBhNlQ3a3JuMmJrMTdXbHg3Q2ZoNDJ5NkdfNXRNMGhaMkhnZC1pRmhB?oc=5",
+      "title": "政策宣導~核定西拉雅族為臺灣原住民族 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVlhzZDNCbTc2TlpUWnRmU2V0REYzRHlLN2RnQ1R4YzRyUEVnWTdvREt1RTlVdXZzZWs1eXhrc1NESGkwZnM1MGVrYkVYSlByMWFPY01ybXplTklKNG9MMEY2SHJoNDF5SHdVRU9VUEVfanBzZy1zMUsxM1M4NXZZLXNmUWpqWjhZMlM3WGV3UHFyal9ONHZOc2VR?oc=5",
+      "title": "政策宣導~海洋科技與產業發展方案 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWstWnJtR0Z1a1lLbTRTeGd3U25RV1FVY3loUkdLNndhQ3FDbE1tSTFtSkNlanBtYnFibWwzMnhSN2tXWFpYREJaR1FUdHpHaWdHclE0RjBTWDZiZGYxYm1LWVRnS1hYY2Z2dWFEYnJ4UjNCWWpTZ1N4SmRFTi14VXVuczRMQ2UySUJuTXMtdjlqcGY5UGdnSE1n?oc=5",
+      "title": "政策宣導~網路販售蔬菜生鮮箱 賺錢有丿步名聲也要顧 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQTQzSTFjdVBZajJlU2txcC1yZUdrRmlBWjNLRTdmZHZ3S2ZHZkNMOWRJYl9EdU5UdVNUUWU5TFBSRlptZE9NdWNYemhCMU1WbEdiSDkzTThmX0hfUjVPSmZmY0JPLUV1cWlpa1Q0RjEzS3Rhck9Gd0FzQWh3TGlvb05zQ1F5azNHQ1piNDJXMFdJcXBVdGdFMm1B?oc=5",
+      "title": "政策宣導~裝潢前必看！！ - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSnhvd001TW50Z1FEbXcwak5Xb19MRWFVTk5jLTZDTFhvaDU0RnAyYmdPU1h5aWhqdmxULVI2YUpJYUUzVlN5Znp1emFfVmxvSEkyNVZ5T0FZdHhLOUMtTnlwTHZHN2QtTEt1YTFUNFpCLWhnaHZRVDd6X0taeklUZ1MwZUhrTU9WdUxHSk1LalZkbjBMM2tWVW9n?oc=5",
+      "title": "政策宣導~運動產業發展綱領 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84QnlpN3hzb3h4bGg0Sm93VDVfaTdIOFNKbjVNQkFja1F4WGhiLTRXXzhBQVFNUXdEbkJzTnFTOTBWRGdFX0djUV84bEd2NFJzMkFobGJrc2gzOXF6TDJF?oc=5",
+      "title": "第 136 期 115年06月 - 農業部桃園區農業改良場",
+      "published_date": "2026-12-09",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYkpnMi1YdUFmWnN4b2NKVkNNZ2ZJZ19hSl9QM19wLUFhUWF2UEJPdDBmNndjRXR4alFPaFd1MTY1SktNVnFwNk9hT3YxUTBFcTFDbHhCNGFVbl9JTEtuLWwxd3pNaFhfWUpYc0VoV3E0MW5ZZ3VvSE1yTTRyVVoteFVpWmlGaUE?oc=5",
+      "title": "農業部攜手全家推出CAS茶葉蛋 安心入味好營養守護國民日常飲食 - 農業知識入口網",
+      "published_date": "2026-12-09",
+      "source": "農業知識入口網－農改場農情關注站",
+      "sent_on": "2026-12-10"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc2Q3OVhMS1l4Tkp1ZEg5cTJJWk81MGRZQnRSaGx6TDNsZkVTQ2FJQWxuY01MdXdjNkdqeDZsUHFaczRPTkl1YmtDdTdoRkJDcGFiRVR6X0UxLVR6Vk9iazhJZjFtVTFFbTVCbERZMVd6aUw1eDRPbkI2dFNEQk9ibjBBclE1RGM?oc=5",
+      "title": "迎2027年第一道曙光 太平山國家森林遊樂區凌晨3點開園、贈新年限定書籤 - 農業知識入口網",
+      "published_date": "2026-12-09",
+      "source": "農業知識入口網－農改場農情關注站",
+      "sent_on": "2026-12-10"
     }
   ]
 }
