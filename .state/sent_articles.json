@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-18",
   "sent_articles": [
     {
       "url": "https://udn.com/news/story/7241/9751354",
@@ -1697,6 +1697,13 @@
       "sent_on": "2026-12-10"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUFVWZUtWamRYNTc2a19DYlBTNU16QVZTc0tTMHEzTUZpLUM0b1h0aml1N3VjY21PWDJxbzZ3NEl4bFUweWVWWXdPdlJRLTZrVUhkRGJwOGpWTHZpTXJYNHF4Ti1hbUU2aXhOTzNwTmJRUWdXWHNiaFBWdzhOamN6M1F3?oc=5",
+      "title": "辦理「國產有機質暨微生物等農田地力肥料推廣及農業政策說明講習會」 - 農業部桃園區農業改良場",
+      "published_date": "2026-11-20",
+      "source": "桃園農改場－活動訊息",
+      "sent_on": "2026-12-18"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNjdPTXViM2x5Rkx3SGdHZUpVOGp3aktOTnRvREtJczA1VzlTcVV5b1NjRml4a1E4Mmx5NkloQVc0VXRhZXhVOWRSLTJTVzFJYTU2N2g4TnlSdy1GWXdxUWtjVnJaSWVNcHNWZkd2RkVyQlhfMXpDbTJKOTRNeVhRUUxB?oc=5",
       "title": "辦理「桶柑果園草生栽培管理及生物炭施用增進土壤碳匯田間示範觀摩會」 - 農業部桃園區農業改良場",
       "published_date": "2026-11-20",
@@ -2593,6 +2600,13 @@
       "sent_on": "2026-12-05"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWd4YmtmUVNfMERCMUw2T2padjZyS1psR2RuT09LUUlFbE16VkNRcTlhOGxBbDk2eWRWTkladTlXc1g5cEdzczhlUUhlT2lLZ05TMkk2S2ZRNGduV1Fhc0RhZjhpNE8tMGxvbHRqQUwtV29CUWxDaVBsenBaUjN4ZG1lVmw0QkZYT01kQVJB?oc=5",
+      "title": "臺中青農分區工作會報 - 臺中區農業改良場",
+      "published_date": "2026-12-05",
+      "source": "台中農改場－新聞資訊",
+      "sent_on": "2026-12-18"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14LURvVDFnNW9PM0xmb3NVdThHMEpUWHF0S193dW9SNHV6N0h0azBSbThqMnJMWmhzc3RZTFRZY3JkdW9DYnJLVXBIV1Z2QnNxS20tbUJIVDdEODdfQk1V?oc=5",
       "title": "蘇鈺琪個人簡歷 - 臺中區農業改良場",
       "published_date": "2026-12-05",
@@ -3062,11 +3076,25 @@
       "sent_on": "2026-12-17"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFVmWmNCa2VHS2VRRUg4MmoySlhlSFpTYTg2TS1uWVNUaVMzLThZVm0xeTN2cUh6c3pwcURtZ0VjaWtMa2ZIUkkyNFRmbkNVWWJqT2RPM0xYRmxScXUwLWh0SEJXb05YaEw4NHhpSlBnd3NzeDNUNjhvdkZzOUkwQ0dieVo5SlRzbHk4aGs2b0dLV28?oc=5",
+      "title": "超純水製造系統(花蓮區農業改良場) - 農業部-花蓮區農業改良場",
+      "published_date": "2026-12-16",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-18"
+    },
+    {
       "url": "https://kmweb.moa.gov.tw/theme_data.php?id=103158&sub_theme=attention&theme=news",
       "title": "富里鄉6千株仙草花海亮相　示範觀摩提前迎接稻草藝術季",
       "published_date": "2026-12-16",
       "source": "農業知識入口網－農改場農情關注站",
       "sent_on": "2026-12-17"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1UzQndJVHhwOTVibzUzZC1HZFBVemZ5bjhrVmlQTVhaRTlwVnRxd2tUcXZQZHdmTS1mdUxzeHRsbjVxS3FZY1lsSGota1plWEQxTWNnMlREQ19XMmE0a09SX0l5YWVfbEFXX2NTWEFBSWwzcFZkcHFMYUVqWGdXS0FkdlJ3OTBwOWNIMjMxUmdjZEdHS0daWXVWWFFWU00?oc=5",
+      "title": "「文旦採收後栽培管理暨果園適用農機具講習」 議程表 - 農業部花蓮區農業改良場",
+      "published_date": "2026-12-17",
+      "source": "花蓮農改場－本場新聞",
+      "sent_on": "2026-12-18"
     }
   ]
 }
